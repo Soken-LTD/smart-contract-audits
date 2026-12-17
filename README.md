@@ -4,10 +4,11 @@ Public smart contract audit reports published by Soken. Each PDF covers the scop
 
 All reports are also listed at [soken.dev/audits](https://soken.dev/audits.html).
 
-## Reports (261)
+## Reports (262)
 
 | Report | Published |
 |---|---|
+| [AilgnsTopicMarkets (Automated by SOKEN MCP)](https://github.com/Soken-LTD/smart-contract-audits/blob/main/AilgnsTopicMarkets%20%28Automated%20by%20SOKEN%20MCP%29.pdf) | 2026-12-17 |
 | [DREMT Token Program Security Review](https://github.com/Soken-LTD/smart-contract-audits/blob/main/DREMT%20Token%20Program%20Security%20Review.pdf) | 2026-11-02 |
 | [Arvo Staking Security Review](https://github.com/Soken-LTD/smart-contract-audits/blob/main/Arvo%20Staking%20Security%20Review.pdf) | 2026-10-21 |
 | [Arvo Application Security Review](https://github.com/Soken-LTD/smart-contract-audits/blob/main/Arvo%20Application%20Security%20Review.pdf) | 2026-10-21 |
